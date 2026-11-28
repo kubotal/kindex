@@ -31,6 +31,7 @@ ingress:
   class: # TBD
   networkPolicy:
     enabled: false
+    ingressControllerNamespace: # TBD
   passthrough: false
   annotations:
     kindex.kubotal.io/link: ""    # Hide ourselves

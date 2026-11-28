@@ -16,7 +16,7 @@ REGISTRY ?=
 # They are code-bound and git-controlled (see the ':=' assignment type).
 
 APP_VERSION := 0.1.0-snapshot
-HELM_VERSION := 0.1.0-snapshot
+HELM_VERSION := 0.2.0-snapshot
 
 IMG_REPO := $(REGISTRY)/exec/kindex
 
